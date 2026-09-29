@@ -1,4 +1,4 @@
-# Taskflow
+This app is called: Morrow — Make room for what matters.
 
 A polished, single-user task manager built with ASP.NET Core Razor Pages and SQLite. Your task data stays in a local SQLite database and survives container restarts through a Docker named volume.
 

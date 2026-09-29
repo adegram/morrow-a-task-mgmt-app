@@ -1,0 +1,15 @@
+services:
+  taskflow:
+    build: .
+    container_name: taskflow
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      TASKFLOW_DB: /app/data/taskflow.db
+    volumes:
+      - taskflow-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  taskflow-data:
